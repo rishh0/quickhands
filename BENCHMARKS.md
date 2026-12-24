@@ -70,7 +70,7 @@ All five use the same model, prompt, element list and safety rules, and treat 60
 
 - **Clock:** starts when the last word is delivered, stops when the first action starts.
 - **Speech is simulated.** Words are fed in at 2.8 words a second so that every setup hears exactly the same thing. Microphone and speech recognition delay is therefore not included.
-- **With a real voice:** four spoken commands took 0.71 to 0.94 s from the last *recognised* word to the first action. This is a small sample, and recognition delay is again not included.
+- **With a real voice:** across 13 spoken commands in two sessions, the first action came 0.74 s (median) after the last *recognised* word, ranging from 0.66 to 1.35 s. Eleven of the 13 were under one second. This is a small sample, and recognition delay is again not included.
 - **Order:** setups take turns within each round, so a slow network period affects all of them.
 - **Correct** means the right app is in front at the end, no wrong app was opened, and for the search task, that a search for Scogo was made. It does not check that the results page finished loading.
 - **The one failure** was the sequential agent on the search task. After opening Safari it asked the model again, and the model wrongly answered that it was done.

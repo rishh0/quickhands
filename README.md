@@ -1,6 +1,6 @@
 # quickhands
 
-Talk to your Mac and it acts in under a second, without a faster model.
+Talk to your Mac and it usually acts in under a second, without a faster model.
 
 A traditional computer-use agent runs one step at a time: screenshot, think, act, repeat. While it thinks, it cannot see or hear. quickhands runs four loops at once (**observe, listen, infer, execute**), so none of them waits for another. The model is unchanged; the waiting around it is what goes away.
 
