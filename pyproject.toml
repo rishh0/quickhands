@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["quickhands"]
+
+[project]
+name = "quickhands"
+version = "0.1.0"
+description = "A voice-driven computer-use agent whose loops never wait on each other"
+requires-python = ">=3.12"
+dependencies = [
+  "groq>=1.7", "google-genai>=3.12", "numpy", "pillow", "python-dotenv",
+  "pyobjc-framework-Quartz", "pyobjc-framework-ApplicationServices", "pyobjc-framework-Cocoa",
+]
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]

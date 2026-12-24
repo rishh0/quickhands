@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Loop activity for "open safari and search for scogo ai"</title>
+<rect width="1000" height="520" fill="#ffffff"/>
+<text x="16" y="28" font-size="18" font-weight="600" fill="#191919">"open safari and search for scogo ai"</text>
+<text x="16" y="48" font-size="13" fill="#666666">One typical real run of each agent. Same model, same Mac. Seconds after the last word.</text>
+<text x="16" y="86" font-size="14" font-weight="600" fill="#191919">Traditional sequential agent</text>
+<line x1="136.3" x2="136.3" y1="106" y2="242" stroke="#e6e6e6"/>
+<line x1="286.0" x2="286.0" y1="106" y2="242" stroke="#e6e6e6"/>
+<line x1="435.6" x2="435.6" y1="106" y2="242" stroke="#e6e6e6"/>
+<line x1="585.2" x2="585.2" y1="106" y2="242" stroke="#e6e6e6"/>
+<line x1="734.8" x2="734.8" y1="106" y2="242" stroke="#e6e6e6"/>
+<line x1="884.4" x2="884.4" y1="106" y2="242" stroke="#e6e6e6"/>
+<text x="16" y="127.0" font-size="13" fill="#191919">Listen</text>
+<rect x="115.0" y="114.0" width="318.6" height="18" rx="4" fill="#257de0"><title>Listen: speech -2.14 to 0.00 s</title></rect>
+<text x="122.0" y="127.0" font-size="12" fill="#191919">speech</text>
+<text x="16" y="161.0" font-size="13" fill="#191919">Observe</text>
+<rect x="525.3" y="148.0" width="26.2" height="18" rx="4" fill="#f47230"><title>Observe:  0.60 to 0.79 s</title></rect>
+<rect x="865.6" y="148.0" width="20.4" height="18" rx="4" fill="#f47230"><title>Observe:  2.87 to 3.02 s</title></rect>
+<text x="16" y="195.0" font-size="13" fill="#191919">Infer</text>
+<rect x="553.6" y="182.0" width="49.1" height="18" rx="4" fill="#00b894"><title>Infer: model 0.79 to 1.13 s</title></rect>
+<text x="560.6" y="195.0" font-size="12" fill="#191919">model</text>
+<rect x="888.0" y="182.0" width="32.7" height="18" rx="4" fill="#00b894"><title>Infer: model 3.02 to 3.26 s</title></rect>
+<text x="16" y="229.0" font-size="13" fill="#191919">Execute</text>
+<rect x="605.1" y="216.0" width="183.7" height="18" rx="4" fill="#f2a600"><title>Execute: open app 1.13 to 2.37 s</title></rect>
+<text x="612.1" y="229.0" font-size="12" fill="#191919">open app</text>
+<rect x="922.9" y="216.0" width="13.6" height="18" rx="4" fill="#f2a600"><title>Execute: open url 3.26 to 3.36 s</title></rect>
+<line x1="605.1" x2="605.1" y1="98" y2="242" stroke="#191919" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="611.1" y="104" font-size="13" font-weight="600" fill="#191919">first action 1133 ms</text>
+<text x="16" y="296" font-size="14" font-weight="600" fill="#191919">quickhands: four loops at once</text>
+<line x1="136.3" x2="136.3" y1="316" y2="452" stroke="#e6e6e6"/>
+<text x="136.3" y="470" font-size="12" text-anchor="middle" fill="#666666">-2 s</text>
+<line x1="286.0" x2="286.0" y1="316" y2="452" stroke="#e6e6e6"/>
+<text x="286.0" y="470" font-size="12" text-anchor="middle" fill="#666666">-1 s</text>
+<line x1="435.6" x2="435.6" y1="316" y2="452" stroke="#e6e6e6"/>
+<text x="435.6" y="470" font-size="12" text-anchor="middle" fill="#666666">0 s</text>
+<line x1="585.2" x2="585.2" y1="316" y2="452" stroke="#e6e6e6"/>
+<text x="585.2" y="470" font-size="12" text-anchor="middle" fill="#666666">1 s</text>
+<line x1="734.8" x2="734.8" y1="316" y2="452" stroke="#e6e6e6"/>
+<text x="734.8" y="470" font-size="12" text-anchor="middle" fill="#666666">2 s</text>
+<line x1="884.4" x2="884.4" y1="316" y2="452" stroke="#e6e6e6"/>
+<text x="884.4" y="470" font-size="12" text-anchor="middle" fill="#666666">3 s</text>
+<text x="16" y="337.0" font-size="13" fill="#191919">Listen</text>
+<rect x="115.0" y="324.0" width="318.6" height="18" rx="4" fill="#257de0"><title>Listen: speech -2.14 to 0.00 s</title></rect>
+<text x="122.0" y="337.0" font-size="12" fill="#191919">speech</text>
+<rect x="435.6" y="324.0" width="202.3" height="18" rx="4" fill="#257de0" fill-opacity="0.3"><title>Listen:  0.00 to 1.37 s</title></rect>
+<text x="16" y="371.0" font-size="13" fill="#191919">Observe</text>
+<rect x="115.0" y="358.0" width="522.9" height="18" rx="4" fill="#f47230"><title>Observe: every frame; only the newest is kept -2.14 to 1.37 s</title></rect>
+<text x="122.0" y="371.0" font-size="12" fill="#191919">every frame; only the newest is kept</text>
+<text x="16" y="405.0" font-size="13" fill="#191919">Infer</text>
+<rect x="501.5" y="392.0" width="37.0" height="18" rx="4" fill="#00b894"><title>Infer: model 0.44 to 0.70 s</title></rect>
+<text x="16" y="439.0" font-size="13" fill="#191919">Execute</text>
+<rect x="532.2" y="426.0" width="84.7" height="18" rx="4" fill="#f2a600"><title>Execute: open app 0.65 to 1.23 s</title></rect>
+<text x="539.2" y="439.0" font-size="12" fill="#191919">open app</text>
+<rect x="619.0" y="426.0" width="18.9" height="18" rx="4" fill="#f2a600"><title>Execute: open url 1.23 to 1.37 s</title></rect>
+<line x1="532.2" x2="532.2" y1="308" y2="452" stroke="#191919" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="538.2" y="314" font-size="13" font-weight="600" fill="#191919">first action 646 ms</text>
+</svg>

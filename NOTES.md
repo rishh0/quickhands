@@ -1,0 +1,16 @@
+# Build log (source for the challenges .docx)
+- Speculation at 250 ms fired in the ~360 ms gaps between spoken words: 7 model calls for one 7-word sentence, and it could have opened the wrong app. Found by the benchmark dry run, not the unit tests. Now 400 ms (think) / 500 ms (open apps) / 600 ms (click, type): 1 call.
+- Stale cache race: after a target vanished, the agent sometimes re-planned from the old element list, because the observe loop had not yet seen the change. Reproduced in 17/20 parallel runs; after dropping the cache on any failed action, 0/20.
+- Terminal cannot ask for Speech Recognition permission (its bundle declares no reason), so listening is a small separate Swift app.
+- gemini-3.8-flash does not support thinking level "minimal"; lowest is "low" (documentation, not yet tried here).
+- Capture measured on the M2 Air: median 38 ms/frame, so about 26 FPS, not 30. Accessibility read of a full Safari window: 110 ms.
+- Checked the tests by breaking 7 protections one at a time: each break failed at least one test.
+- First real run (Gemini 3.5 Flash-Lite, free tier, screenshot every call): all 3 tasks ended correctly, but the first model reply took 2.0-3.5 s and later ones up to 6.5 s; first action 2.6 s, 2.6 s and 16 s after speech. The 16 s case: the model invented element id 55 twice; the guard refused both. One Gemini request hung for minutes, so requests now time out at 8 s.
+- Model probe with synthetic prompts, time to first complete action: Gemini 3.5 Flash-Lite 1.1-7.2 s; gpt-oss-20b/120b on Groq 0.3-0.7 s but opened Notes on "open notes no wait open the calculator" with the original prompt; Qwen 3.8 27B on Groq 0.17-0.37 s, 4/4 correct (with the improved prompt). Few samples each.
+- Groq free limit for Qwen: 7,000 input tokens/min, 100 requests/day. So the element list goes as text (~430 tokens for a short list) and a screenshot is attached only when that list is thin or a plan failed.
+- Second real run (Qwen on Groq): 3/3 correct, first action 0.89 / 0.70 / 0.70 s after the last word, simulated speech, one run each.
+- First voice session: open, search and "stop" (cut off typing mid-paragraph) worked. Three failures, all fixed with tests:
+  1. Groq also limits this model to 10 requests/min. The limit was hit and the task died silently ("open Notes and write..." only opened Notes, twice). Now it waits and retries, and says so.
+  2. Half-sentences ("Open", "search for") triggered requests. The agent now waits longer when the last word cannot end an instruction.
+  3. "Click the first result" looked 6 times and never clicked. Safari fills its accessibility tree lazily; the first, nearly empty read (17 elements) was cached because no pixels changed. The cache now also expires after 0.5 s, a repeated look adds a screenshot, and it gives up after 3 fruitless looks.
+- Second voice session: first action 0.94 / 0.74 / 0.71 / 0.90 s after the last recognised word (real microphone; recogniser delay not included). Bugs: one click was made 3 times because the model left out its closing "done" and was asked again (fixed: a plan that does not ask to look again is complete); "sea" was heard as "C" and it wrote about the letter (prompt now asks for the sensible reading; not retested); the first attempt at the click hit the free-tier limit and had to wait.
